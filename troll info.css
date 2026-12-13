@@ -4315,19 +4315,19 @@ body.halloween-theme #halloween-decor {
 
     width: auto;
     height: auto;
-    padding: 5px 11px;
+    padding: 5px 10px;
     margin: 0;
 
-    background: rgba(10, 35, 60, 0.55);
-    border: 1px solid rgba(60, 150, 255, 0.45);
-    border-radius: 9px;
+    color: #70b7ff;
+    background: rgba(59, 130, 246, 0.16);
+    border: 1px solid rgba(59, 130, 246, 0.35);
+    border-radius: 6px;
 
-    color: #79baff;
     font-family: inherit;
     font-size: 11px;
-    font-weight: 700;
+    font-weight: 800;
     line-height: 1.2;
-    letter-spacing: 0.05em;
+    white-space: nowrap;
 
     cursor: pointer;
     appearance: none;
@@ -4335,8 +4335,8 @@ body.halloween-theme #halloween-decor {
 }
 
 #cit-secret-trigger:hover {
-    background: rgba(25, 65, 105, 0.65);
-    border-color: #64b5ff;
+    background: rgba(59, 130, 246, 0.24);
+    border-color: rgba(59, 130, 246, 0.55);
 }
 
 
@@ -5851,4 +5851,1375 @@ body.sapphire-theme .special-themes:not(#sapphire-collection) .theme-card {
     border-color: var(--music-accent);
     background: rgba(var(--theme-accent-rgb, 77, 157, 255), .24);
     color: var(--music-accent);
+}
+
+
+/* =========================================
+   🎄 THÈME DE NOËL — ÉDITION LIMITÉE 2026
+========================================= */
+.christmas-card {
+    border-color: rgba(91, 190, 255, .55) !important;
+    background: linear-gradient(135deg, rgba(10, 48, 77, .92), rgba(15, 75, 65, .82)) !important;
+    box-shadow: 0 0 24px rgba(80, 190, 255, .12);
+}
+
+.christmas-card .theme-label,
+body.christmas-theme .eyebrow {
+    color: #8edcff !important;
+}
+
+.christmas-card h3 {
+    color: #fff !important;
+}
+
+body.christmas-theme {
+    --theme-accent: #8edcff;
+    --theme-accent-rgb: 142, 220, 255;
+    --theme-glow: rgba(20, 105, 150, .42);
+    background: #071724 !important;
+    color: #effaff !important;
+}
+
+body.christmas-theme::before {
+    background:
+        radial-gradient(circle at 12% 18%, rgba(35, 145, 190, .30), transparent 28%),
+        radial-gradient(circle at 82% 15%, rgba(70, 180, 145, .22), transparent 30%),
+        radial-gradient(circle at 65% 55%, rgba(180, 225, 255, .13), transparent 25%),
+        #071724;
+}
+
+body.christmas-theme header,
+body.christmas-theme footer {
+    background: rgba(5, 28, 43, .96) !important;
+    border-color: rgba(142, 220, 255, .35) !important;
+}
+
+body.christmas-theme .profile-card,
+body.christmas-theme .skill-card,
+body.christmas-theme .project-card,
+body.christmas-theme .experience-card,
+body.christmas-theme .theme-card,
+body.christmas-theme .about-v4-intro,
+body.christmas-theme .about-v4-mini,
+body.christmas-theme .about-v4-goal {
+    border-color: rgba(142, 220, 255, .35) !important;
+    background-color: rgba(7, 37, 54, .82) !important;
+}
+
+body.christmas-theme h1,
+body.christmas-theme h2,
+body.christmas-theme h3 {
+    color: #d8f4ff;
+}
+
+body.christmas-theme .primary-button,
+body.christmas-theme .experience-button,
+body.christmas-theme .theme-button {
+    border-color: #8edcff;
+}
+
+body.christmas-theme .special-themes-menu-item,
+body.christmas-theme .special-theme-link {
+    color: #effaff !important;
+    border-color: rgba(142, 220, 255, .4) !important;
+}
+
+
+/* =========================================
+   🎄 DÉCORATIONS ANIMÉES DE NOËL
+========================================= */
+#christmas-decor {
+    display: none;
+}
+
+body.christmas-theme #christmas-decor {
+    display: block;
+    position: fixed;
+    inset: 0;
+    z-index: 5;
+    overflow: hidden;
+    pointer-events: none;
+    user-select: none;
+}
+
+.christmas-float {
+    position: absolute;
+    display: block;
+    font-size: clamp(24px, 3.8vw, 46px);
+    filter: drop-shadow(0 0 10px rgba(150, 220, 255, .45));
+    animation: christmas-drift 7s ease-in-out infinite;
+    will-change: transform;
+}
+
+.tree-one { left: 2%; top: 18%; font-size: clamp(34px, 5vw, 58px); animation-delay: -1s; }
+.tree-two { right: 3%; bottom: 17%; font-size: clamp(30px, 4.5vw, 52px); animation-delay: -4s; }
+.santa-one { right: 12%; top: 12%; animation-name: christmas-sleigh; animation-duration: 11s; animation-delay: -3s; }
+.snowman-one { left: 8%; bottom: 12%; animation-delay: -2s; }
+.snowflake-one { left: 25%; top: 12%; animation-name: christmas-twinkle; animation-duration: 4s; }
+.snowflake-two { right: 23%; bottom: 13%; animation-name: christmas-twinkle; animation-duration: 5s; animation-delay: -2s; }
+.gift-one { left: 17%; top: 54%; animation-delay: -3s; }
+.gift-two { right: 16%; top: 58%; animation-delay: -5s; }
+.reindeer-one { right: 32%; top: 8%; animation-name: christmas-sleigh; animation-duration: 13s; animation-delay: -7s; }
+.bell-one { left: 43%; bottom: 8%; animation-name: christmas-swing; animation-duration: 3.5s; }
+.sock-one { right: 6%; top: 43%; animation-delay: -1.5s; }
+.star-one { left: 5%; top: 42%; color: #ffe9a8; animation-name: christmas-twinkle; }
+.star-two { right: 42%; bottom: 8%; animation-name: christmas-twinkle; animation-delay: -2.5s; }
+.candy-one { left: 34%; bottom: 18%; animation-delay: -4.5s; }
+.hat-one { right: 7%; top: 72%; animation-delay: -3.5s; }
+.candy-two { left: 58%; top: 22%; animation-delay: -2.2s; }
+.helper-one { left: 47%; top: 7%; animation-name: christmas-sleigh; animation-duration: 12s; }
+.sleigh-one { right: 35%; bottom: 17%; animation-name: christmas-sleigh; animation-duration: 10s; }
+.scarf-one { left: 5%; top: 72%; animation-delay: -4s; }
+.gloves-one { right: 27%; top: 72%; animation-delay: -1.8s; }
+.candle-one { left: 70%; bottom: 7%; animation-name: christmas-twinkle; animation-duration: 4.5s; }
+
+@keyframes christmas-drift {
+    0%, 100% { transform: translate3d(0, 0, 0) rotate(-8deg); }
+    50% { transform: translate3d(16px, -22px, 0) rotate(9deg); }
+}
+
+@keyframes christmas-sleigh {
+    0%, 100% { transform: translate3d(-8px, 0, 0) rotate(-5deg); }
+    50% { transform: translate3d(22px, 18px, 0) rotate(7deg); }
+}
+
+@keyframes christmas-twinkle {
+    0%, 100% { opacity: .45; transform: scale(.8) rotate(-12deg); }
+    50% { opacity: 1; transform: scale(1.2) rotate(12deg); }
+}
+
+@keyframes christmas-swing {
+    0%, 100% { transform: rotate(-15deg) translateY(0); }
+    50% { transform: rotate(15deg) translateY(-10px); }
+}
+
+.christmas-collection .christmas-card {
+    border-color: rgba(130, 220, 255, .7) !important;
+    background: linear-gradient(135deg, rgba(10, 48, 77, .96), rgba(15, 75, 65, .92)) !important;
+    box-shadow: 0 0 28px rgba(80, 190, 255, .18);
+}
+
+body.christmas-theme .christmas-collection .special-header h2 {
+    color: #d8f4ff;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .christmas-float { animation: none !important; }
+}
+
+
+/* Renforcement visuel : le thème doit être clairement visible sur toute la page */
+body.christmas-theme {
+    background-color: #071724 !important;
+    background-image: radial-gradient(ellipse at top, rgba(20, 92, 116, .35), transparent 58%) !important;
+    color: #effaff !important;
+}
+body.christmas-theme main > section:not(.home),
+body.christmas-theme .about-section,
+body.christmas-theme .skills-section,
+body.christmas-theme .projects-section,
+body.christmas-theme .experience-section {
+    color: #effaff !important;
+}
+body.christmas-theme .profile-card,
+body.christmas-theme .skill-card,
+body.christmas-theme .project-card,
+body.christmas-theme .experience-card,
+body.christmas-theme .theme-card,
+body.christmas-theme .about-v4-intro,
+body.christmas-theme .about-v4-mini,
+body.christmas-theme .about-v4-goal,
+body.christmas-theme .card {
+    background: linear-gradient(145deg, rgba(9, 43, 62, .96), rgba(8, 57, 55, .90)) !important;
+    border-color: rgba(142, 220, 255, .42) !important;
+    box-shadow: 0 8px 28px rgba(0, 0, 0, .22), 0 0 18px rgba(91, 190, 255, .08);
+}
+body.christmas-theme p,
+body.christmas-theme li,
+body.christmas-theme label {
+    color: #d7eaf3;
+}
+body.christmas-theme button,
+body.christmas-theme .primary-button,
+body.christmas-theme .experience-button,
+body.christmas-theme .theme-button {
+    background: linear-gradient(120deg, #0d8065, #126b9b) !important;
+    color: #fff !important;
+    border: 1px solid #8edcff !important;
+}
+body.christmas-theme a {
+    text-decoration-color: rgba(142, 220, 255, .6);
+}
+@media (max-width: 600px) {
+    .christmas-float { font-size: 25px; }
+    .tree-one, .tree-two { font-size: 34px; }
+}
+
+
+/* =========================================
+   🎄 NOËL — PALETTE ROUGE / VERT + DÉCORATIONS VISIBLES
+   Correctif visuel renforcé
+========================================= */
+body.christmas-theme {
+    --theme-accent: #ff5264;
+    --theme-accent-rgb: 255, 82, 100;
+    --theme-glow: rgba(210, 25, 50, .42);
+    position: relative !important;
+    background:
+        radial-gradient(ellipse at 4% 28%, rgba(190, 18, 42, .48) 0%, transparent 36%),
+        radial-gradient(ellipse at 96% 28%, rgba(12, 132, 65, .42) 0%, transparent 37%),
+        radial-gradient(ellipse at 50% 88%, rgba(105, 10, 28, .25) 0%, transparent 43%),
+        #090b0a !important;
+    color: #fff4ed !important;
+}
+
+body.christmas-theme::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background:
+        radial-gradient(circle at 8% 72%, rgba(255, 45, 68, .15), transparent 28%),
+        radial-gradient(circle at 92% 70%, rgba(20, 190, 90, .14), transparent 30%),
+        linear-gradient(110deg, rgba(115, 8, 28, .10), transparent 48%, rgba(8, 95, 43, .12));
+}
+
+body.christmas-theme header,
+body.christmas-theme footer,
+body.christmas-theme nav {
+    background: rgba(13, 12, 12, .96) !important;
+    border-color: rgba(220, 55, 70, .65) !important;
+    box-shadow: 0 4px 24px rgba(0, 0, 0, .28), 0 0 18px rgba(20, 150, 70, .12);
+}
+
+body.christmas-theme .profile-card,
+body.christmas-theme .skill-card,
+body.christmas-theme .project-card,
+body.christmas-theme .experience-card,
+body.christmas-theme .theme-card,
+body.christmas-theme .about-v4-intro,
+body.christmas-theme .about-v4-mini,
+body.christmas-theme .about-v4-goal,
+body.christmas-theme .card,
+body.christmas-theme article {
+    background: linear-gradient(125deg, rgba(112, 13, 31, .96) 0%, rgba(35, 22, 23, .97) 48%, rgba(9, 78, 40, .96) 100%) !important;
+    border: 1px solid rgba(220, 70, 76, .58) !important;
+    box-shadow: 0 9px 28px rgba(0, 0, 0, .30), 0 0 18px rgba(15, 145, 66, .12) !important;
+}
+
+body.christmas-theme h1,
+body.christmas-theme h2,
+body.christmas-theme h3,
+body.christmas-theme h4 {
+    color: #fff0e8 !important;
+    text-shadow: 0 0 14px rgba(210, 35, 55, .22);
+}
+
+body.christmas-theme p,
+body.christmas-theme li,
+body.christmas-theme label {
+    color: #f4e8e4 !important;
+}
+
+body.christmas-theme button,
+body.christmas-theme .primary-button,
+body.christmas-theme .experience-button,
+body.christmas-theme .theme-button {
+    background: linear-gradient(110deg, #a91632 0%, #74152b 48%, #08743b 100%) !important;
+    color: #fff !important;
+    border: 1px solid rgba(255, 190, 170, .72) !important;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, .22), 0 0 12px rgba(15, 145, 66, .14);
+}
+
+.christmas-card,
+.christmas-collection .christmas-card {
+    border: 1px solid rgba(230, 75, 85, .82) !important;
+    background: linear-gradient(125deg, rgba(133, 15, 38, .98), rgba(34, 25, 24, .98) 50%, rgba(7, 91, 44, .98)) !important;
+    box-shadow: 0 0 28px rgba(190, 25, 48, .18), 0 0 25px rgba(12, 130, 62, .16) !important;
+}
+
+body.christmas-theme .special-themes-menu-item,
+body.christmas-theme .special-theme-link {
+    border-color: rgba(220, 70, 76, .62) !important;
+    background: linear-gradient(110deg, rgba(120, 14, 34, .82), rgba(8, 90, 43, .82)) !important;
+    color: #fff4ed !important;
+}
+
+/* Les décorations passent au-dessus du site, sans bloquer les clics. */
+#christmas-decor {
+    display: none !important;
+}
+
+body.christmas-theme #christmas-decor {
+    display: block !important;
+    position: fixed !important;
+    inset: 0 !important;
+    z-index: 9998 !important;
+    overflow: hidden !important;
+    pointer-events: none !important;
+    user-select: none !important;
+    visibility: visible !important;
+}
+
+.christmas-float {
+    position: absolute !important;
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1;
+    z-index: 9999 !important;
+    font-size: clamp(27px, 4vw, 48px) !important;
+    line-height: 1 !important;
+    filter: drop-shadow(0 3px 8px rgba(0, 0, 0, .55)) !important;
+    animation: christmas-festive-float 6s ease-in-out infinite !important;
+    will-change: transform;
+}
+
+.tree-one { left: 2%; top: 18%; font-size: clamp(38px, 5vw, 60px) !important; }
+.tree-two { right: 3%; bottom: 17%; font-size: clamp(35px, 4.5vw, 55px) !important; animation-delay: -3s !important; }
+.santa-one { right: 12%; top: 12%; animation-duration: 9s !important; }
+.santa-two { left: 58%; top: 8%; animation-duration: 11s !important; animation-delay: -4s !important; }
+.snowman-one { left: 8%; bottom: 12%; animation-delay: -2s !important; }
+.snowflake-one { left: 25%; top: 12%; animation-duration: 4s !important; }
+.snowflake-two { right: 23%; bottom: 13%; animation-duration: 5s !important; animation-delay: -2s !important; }
+.snowflake-three { left: 72%; top: 48%; animation-duration: 4.5s !important; animation-delay: -1.5s !important; }
+.gift-one { left: 17%; top: 54%; animation-delay: -3s !important; }
+.gift-two { right: 16%; top: 58%; animation-delay: -5s !important; }
+.gift-three { left: 48%; bottom: 12%; animation-delay: -2.5s !important; }
+.reindeer-one { right: 32%; top: 8%; animation-duration: 10s !important; animation-delay: -7s !important; }
+.bell-one { left: 43%; bottom: 8%; animation-name: christmas-festive-swing !important; }
+.sock-one { right: 6%; top: 43%; animation-delay: -1.5s !important; }
+.star-one { left: 5%; top: 42%; }
+.star-two { right: 42%; bottom: 8%; animation-delay: -2.5s !important; }
+.star-three { right: 8%; top: 28%; animation-delay: -1.2s !important; }
+.candy-one { left: 34%; bottom: 18%; animation-delay: -4.5s !important; }
+.candy-two { left: 58%; top: 22%; animation-delay: -2.2s !important; }
+.hat-one { right: 7%; top: 72%; animation-delay: -3.5s !important; }
+.helper-one { left: 47%; top: 7%; animation-duration: 12s !important; }
+.sleigh-one { right: 35%; bottom: 17%; animation-duration: 10s !important; }
+.scarf-one { left: 5%; top: 72%; animation-delay: -4s !important; }
+.gloves-one { right: 27%; top: 72%; animation-delay: -1.8s !important; }
+.candle-one { left: 70%; bottom: 7%; animation-duration: 4.5s !important; }
+.elf-one { left: 22%; top: 75%; animation-delay: -2s !important; }
+.cookie-one { right: 19%; top: 34%; animation-delay: -4s !important; }
+.milk-one { left: 64%; bottom: 8%; animation-delay: -1s !important; }
+
+@keyframes christmas-festive-float {
+    0%, 100% { transform: translate3d(0, 0, 0) rotate(-9deg) scale(1); }
+    50% { transform: translate3d(18px, -25px, 0) rotate(10deg) scale(1.12); }
+}
+
+@keyframes christmas-festive-swing {
+    0%, 100% { transform: rotate(-18deg) translateY(0); }
+    50% { transform: rotate(18deg) translateY(-13px); }
+}
+
+@media (max-width: 600px) {
+    .christmas-float { font-size: 29px !important; }
+    .tree-one, .tree-two { font-size: 38px !important; }
+}
+
+
+/* =====================================================
+   CORRECTIF FINAL NOËL — priorité maximale sur les cartes
+   et sur le fond global (sans modifier le lecteur audio)
+===================================================== */
+body.christmas-theme {
+    --theme-accent: #e83d50 !important;
+    --theme-accent-rgb: 232, 61, 80 !important;
+    --theme-glow: rgba(190, 22, 48, .42) !important;
+    background: #080909 !important;
+    background-color: #080909 !important;
+    color: #fff3ed !important;
+}
+
+/* Même principe que le halo Halloween : rouge à gauche,
+   centre presque noir, vert à droite. */
+body.christmas-theme::before {
+    content: "" !important;
+    position: fixed !important;
+    inset: 0 !important;
+    z-index: -1 !important;
+    pointer-events: none !important;
+    background:
+        radial-gradient(ellipse at 8% 35%, rgba(190, 20, 48, .48), transparent 39%),
+        radial-gradient(ellipse at 92% 38%, rgba(12, 132, 62, .43), transparent 40%),
+        linear-gradient(90deg, rgba(105, 8, 28, .34) 0%, rgba(8, 9, 9, .96) 49%, rgba(5, 75, 35, .34) 100%) !important;
+}
+
+/* La carte reste rouge/vert même si le thème n'est pas encore activé. */
+html body .christmas-collection #christmas-theme-card,
+html body.christmas-theme .christmas-collection #christmas-theme-card,
+html body #christmas-theme-card.christmas-card {
+    background: linear-gradient(110deg,
+        rgba(132, 12, 38, .98) 0%,
+        rgba(55, 17, 26, .98) 34%,
+        rgba(20, 20, 18, .99) 51%,
+        rgba(8, 78, 39, .98) 100%) !important;
+    background-color: #28151b !important;
+    border: 1px solid rgba(226, 73, 83, .9) !important;
+    box-shadow:
+        0 0 24px rgba(185, 20, 48, .22),
+        0 0 25px rgba(8, 125, 55, .20),
+        0 12px 30px rgba(0, 0, 0, .30) !important;
+}
+
+html body #christmas-theme-card .theme-label {
+    color: #ffd2d0 !important;
+}
+html body #christmas-theme-card h3,
+html body #christmas-theme-card p,
+html body #christmas-theme-card .theme-status {
+    color: #fff3ed !important;
+}
+html body #christmas-theme-card .theme-button,
+html body.christmas-theme #christmas-theme-card .theme-button {
+    background: linear-gradient(105deg, #a91632 0%, #541827 48%, #08743b 100%) !important;
+    border: 1px solid rgba(255, 205, 190, .8) !important;
+    color: #fff !important;
+}
+
+/* Le décor est au-dessus des panneaux et ne bloque jamais les clics. */
+body.christmas-theme #christmas-decor {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    position: fixed !important;
+    inset: 0 !important;
+    z-index: 99999 !important;
+    overflow: hidden !important;
+    pointer-events: none !important;
+}
+body.christmas-theme #christmas-decor .christmas-float {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1;
+    position: absolute !important;
+    z-index: 100000 !important;
+    line-height: 1 !important;
+    font-size: clamp(28px, 4vw, 50px) !important;
+    filter: drop-shadow(0 3px 8px rgba(0, 0, 0, .65)) !important;
+    animation: christmas-festive-float 6s ease-in-out infinite !important;
+}
+
+@media (max-width: 600px) {
+    body.christmas-theme #christmas-decor .christmas-float {
+        font-size: 30px !important;
+    }
+}
+
+
+/* =====================================================
+   NOËL — CORRECTION DÉFINITIVE DES DEUX ENCADRÉS
+   La collection (grand panneau) et la carte intérieure
+   reprennent le principe du thème Halloween : rouge,
+   centre sombre, vert. Aucun violet.
+===================================================== */
+html body .christmas-collection,
+html body.christmas-theme .christmas-collection {
+    background:
+        radial-gradient(ellipse at 4% 28%, rgba(190, 18, 42, .30) 0%, transparent 42%),
+        radial-gradient(ellipse at 96% 28%, rgba(12, 132, 65, .28) 0%, transparent 43%),
+        linear-gradient(110deg, rgba(105, 8, 28, .96) 0%, rgba(18, 13, 14, .98) 49%, rgba(5, 75, 35, .96) 100%) !important;
+    background-color: #100d0e !important;
+    border: 1px solid rgba(195, 65, 75, .78) !important;
+    box-shadow:
+        0 0 25px rgba(175, 20, 45, .16),
+        0 0 25px rgba(8, 115, 52, .16),
+        0 12px 32px rgba(0, 0, 0, .28) !important;
+    color: #fff3ed !important;
+}
+
+html body .christmas-collection .special-header h2,
+html body.christmas-theme .christmas-collection .special-header h2 {
+    color: #fff0e8 !important;
+    text-shadow: 0 0 14px rgba(190, 25, 48, .25) !important;
+}
+
+html body .christmas-collection .special-header p,
+html body .christmas-collection .special-badge {
+    color: #f5dfd9 !important;
+}
+
+html body .christmas-collection #christmas-theme-card,
+html body.christmas-theme .christmas-collection #christmas-theme-card {
+    background:
+        linear-gradient(110deg,
+            rgba(132, 12, 38, .99) 0%,
+            rgba(55, 17, 26, .99) 34%,
+            rgba(20, 20, 18, .99) 51%,
+            rgba(8, 78, 39, .99) 100%) !important;
+    background-color: #28151b !important;
+    border: 1px solid rgba(226, 73, 83, .92) !important;
+    box-shadow:
+        0 0 24px rgba(185, 20, 48, .22),
+        0 0 25px rgba(8, 125, 55, .20),
+        0 12px 30px rgba(0, 0, 0, .30) !important;
+}
+
+/* Fond global actif : halo rouge à gauche, noir au centre, vert à droite. */
+html body.christmas-theme {
+    isolation: isolate !important;
+    background:
+        radial-gradient(ellipse at 4% 24%, rgba(190, 18, 42, .36) 0%, transparent 38%),
+        radial-gradient(ellipse at 96% 24%, rgba(12, 132, 65, .32) 0%, transparent 39%),
+        linear-gradient(110deg, #210910 0%, #090b0a 49%, #061b0e 100%) !important;
+    background-color: #090b0a !important;
+    color: #fff4ed !important;
+}
+
+html body.christmas-theme::before {
+    background:
+        radial-gradient(circle at 8% 72%, rgba(255, 45, 68, .15), transparent 28%),
+        radial-gradient(circle at 92% 70%, rgba(20, 190, 90, .14), transparent 30%) !important;
+}
+
+/* =====================================================
+   NOËL — HABILLAGE COMPLET DU SITE (rouge / noir / vert)
+   Ajout global : navigation, expertise, cartes, liens,
+   boutons et décorations. Le lecteur audio reste inchangé.
+===================================================== */
+html body.christmas-theme {
+    --theme-accent: #ef5964 !important;
+    --theme-accent-rgb: 239, 89, 100 !important;
+    --theme-glow: rgba(165, 18, 43, .38) !important;
+    color: #fff3ec !important;
+    background-color: #080b09 !important;
+}
+
+/* Barre du haut et navigation */
+html body.christmas-theme .header {
+    background: linear-gradient(105deg, rgba(76, 8, 24, .96), rgba(9, 12, 10, .97) 52%, rgba(5, 65, 31, .96)) !important;
+    border-bottom: 1px solid rgba(208, 65, 76, .55) !important;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, .28), 0 1px 18px rgba(20, 125, 57, .12) !important;
+}
+html body.christmas-theme .brand,
+html body.christmas-theme .brand span,
+html body.christmas-theme .navigation a,
+html body.christmas-theme .navigation > button,
+html body.christmas-theme .theme-picker,
+html body.christmas-theme .theme-picker span {
+    color: #fff2eb !important;
+}
+html body.christmas-theme .navigation a,
+html body.christmas-theme .special-themes-menu-item,
+html body.christmas-theme .special-theme-link {
+    border-color: rgba(206, 75, 83, .42) !important;
+}
+html body.christmas-theme .navigation a:hover,
+html body.christmas-theme .special-themes-menu-item:hover,
+html body.christmas-theme .special-theme-link:hover {
+    color: #ffffff !important;
+    background: linear-gradient(100deg, rgba(145, 19, 43, .72), rgba(8, 105, 49, .72)) !important;
+}
+html body.christmas-theme .menu-button {
+    border-color: rgba(205, 72, 81, .55) !important;
+    background: rgba(83, 12, 28, .38) !important;
+}
+html body.christmas-theme .menu-button span {
+    background: #ffe8df !important;
+}
+html body.christmas-theme #theme-select {
+    color: #fff2eb !important;
+    border-color: rgba(197, 70, 79, .55) !important;
+    background: #211014 !important;
+}
+
+/* Titres, petites étiquettes et liens */
+html body.christmas-theme .eyebrow,
+html body.christmas-theme .profile-section h3,
+html body.christmas-theme .skill-number,
+html body.christmas-theme .experience-current-tag,
+html body.christmas-theme .experience-old-tag {
+    color: #ffb7a9 !important;
+}
+html body.christmas-theme a:not(.brand):not(.footer-logo) {
+    color: #ffc2b6 !important;
+    text-decoration-color: rgba(255, 194, 182, .48) !important;
+}
+html body.christmas-theme a:not(.brand):not(.footer-logo):hover {
+    color: #a9f0bd !important;
+}
+html body.christmas-theme h1,
+html body.christmas-theme h2,
+html body.christmas-theme h3,
+html body.christmas-theme h4 {
+    color: #fff0e8 !important;
+}
+
+/* Encadré expertise et ses pastilles */
+html body.christmas-theme .profile-card,
+html body.christmas-theme .profile-section,
+html body.christmas-theme .about-v4-intro,
+html body.christmas-theme .about-v4-mini,
+html body.christmas-theme .about-v4-goal {
+    border-color: rgba(190, 65, 75, .48) !important;
+    background: linear-gradient(125deg, rgba(62, 12, 25, .92), rgba(12, 17, 13, .94) 54%, rgba(7, 61, 31, .88)) !important;
+}
+html body.christmas-theme .expertise-list > span {
+    color: #fff0e8 !important;
+    border: 1px solid rgba(208, 77, 82, .42) !important;
+    background: linear-gradient(110deg, rgba(119, 18, 39, .66), rgba(20, 20, 17, .78) 55%, rgba(8, 94, 44, .68)) !important;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, .18) !important;
+}
+html body.christmas-theme .expertise-list > span:hover {
+    border-color: rgba(139, 222, 157, .75) !important;
+    background: linear-gradient(110deg, rgba(145, 22, 46, .82), rgba(9, 112, 52, .82)) !important;
+}
+html body.christmas-theme .separator,
+html body.christmas-theme .experience-divider {
+    background: linear-gradient(90deg, transparent, rgba(220, 75, 82, .72), rgba(15, 145, 67, .72), transparent) !important;
+    border-color: rgba(170, 72, 75, .35) !important;
+}
+
+/* Toutes les cartes et encadrés principaux */
+html body.christmas-theme .profile-card,
+html body.christmas-theme .skill-card,
+html body.christmas-theme .project-card,
+html body.christmas-theme .experience-card,
+html body.christmas-theme .experience-stat,
+html body.christmas-theme .experience-role,
+html body.christmas-theme .experience-reviews,
+html body.christmas-theme .experience-upcoming,
+html body.christmas-theme .discord-presence,
+html body.christmas-theme .contact-card,
+html body.christmas-theme .social-card,
+html body.christmas-theme .card {
+    color: #fff2eb !important;
+    border-color: rgba(183, 65, 73, .48) !important;
+    background: linear-gradient(125deg, rgba(66, 12, 26, .88), rgba(13, 16, 13, .94) 52%, rgba(7, 67, 33, .84)) !important;
+    box-shadow: 0 10px 28px rgba(0, 0, 0, .22), 0 0 18px rgba(20, 110, 53, .08) !important;
+}
+html body.christmas-theme .skill-card:hover,
+html body.christmas-theme .project-card:hover,
+html body.christmas-theme .experience-card:hover {
+    border-color: rgba(229, 91, 94, .72) !important;
+    box-shadow: 0 12px 32px rgba(0, 0, 0, .28), 0 0 20px rgba(12, 132, 58, .16) !important;
+}
+html body.christmas-theme .experience-card-header,
+html body.christmas-theme .experience-carousel-controls,
+html body.christmas-theme .experience-current-tag,
+html body.christmas-theme .experience-old-tag {
+    border-color: rgba(203, 72, 80, .48) !important;
+    background: linear-gradient(100deg, rgba(111, 16, 37, .7), rgba(7, 88, 42, .65)) !important;
+}
+
+/* Boutons, boutons de navigation et liens mis en avant */
+html body.christmas-theme .primary-button,
+html body.christmas-theme .experience-button,
+html body.christmas-theme .theme-button,
+html body.christmas-theme button:not(.music-floating-button):not(.music-loop-button) {
+    color: #fff8f2 !important;
+    border-color: rgba(232, 126, 117, .72) !important;
+    background: linear-gradient(105deg, #941a35 0%, #35151d 48%, #08743b 100%) !important;
+}
+html body.christmas-theme .primary-button:hover,
+html body.christmas-theme .experience-button:hover,
+html body.christmas-theme .theme-button:hover,
+html body.christmas-theme button:not(.music-floating-button):not(.music-loop-button):hover {
+    filter: brightness(1.13) !important;
+}
+
+/* Pied de page et zones secondaires */
+html body.christmas-theme footer,
+html body.christmas-theme .footer {
+    color: #fff1e9 !important;
+    background: linear-gradient(105deg, rgba(65, 9, 25, .97), rgba(8, 12, 9, .98) 50%, rgba(5, 62, 30, .96)) !important;
+    border-top: 1px solid rgba(190, 67, 76, .5) !important;
+}
+html body.christmas-theme .footer a,
+html body.christmas-theme .footer-logo {
+    color: #ffd0c3 !important;
+}
+
+/* Décorations : conteneur visible, emojis au premier plan et animés */
+html body.christmas-theme #christmas-decor {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    position: fixed !important;
+    inset: 0 !important;
+    z-index: 999999 !important;
+    overflow: hidden !important;
+    pointer-events: none !important;
+}
+html body.christmas-theme #christmas-decor .christmas-float {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1;
+    position: absolute !important;
+    z-index: 1000000 !important;
+    width: auto !important;
+    height: auto !important;
+    color: initial !important;
+    font-family: "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", sans-serif !important;
+    font-size: clamp(29px, 4vw, 52px) !important;
+    line-height: 1.15 !important;
+    text-shadow: 0 3px 9px rgba(0, 0, 0, .65) !important;
+    filter: drop-shadow(0 3px 7px rgba(0, 0, 0, .55)) !important;
+    animation: christmas-festive-float 5.5s ease-in-out infinite !important;
+    transform-origin: center !important;
+}
+html body.christmas-theme #christmas-decor .tree-one { left: 2% !important; top: 20% !important; }
+html body.christmas-theme #christmas-decor .tree-two { right: 3% !important; bottom: 17% !important; }
+html body.christmas-theme #christmas-decor .santa-one { right: 12% !important; top: 12% !important; animation-duration: 8s !important; }
+html body.christmas-theme #christmas-decor .snowman-one { left: 8% !important; bottom: 12% !important; }
+html body.christmas-theme #christmas-decor .snowflake-one { left: 25% !important; top: 12% !important; }
+html body.christmas-theme #christmas-decor .snowflake-two { right: 23% !important; bottom: 13% !important; }
+html body.christmas-theme #christmas-decor .gift-one { left: 17% !important; top: 54% !important; }
+html body.christmas-theme #christmas-decor .gift-two { right: 16% !important; top: 58% !important; }
+html body.christmas-theme #christmas-decor .reindeer-one { right: 32% !important; top: 8% !important; }
+html body.christmas-theme #christmas-decor .bell-one { left: 43% !important; bottom: 8% !important; }
+html body.christmas-theme #christmas-decor .star-one { left: 5% !important; top: 42% !important; }
+html body.christmas-theme #christmas-decor .star-two { right: 42% !important; bottom: 8% !important; }
+html body.christmas-theme #christmas-decor .candy-one { left: 34% !important; bottom: 18% !important; }
+html body.christmas-theme #christmas-decor .helper-one { left: 47% !important; top: 7% !important; }
+html body.christmas-theme #christmas-decor .sleigh-one { right: 35% !important; bottom: 17% !important; }
+@keyframes christmas-festive-float {
+    0%, 100% { transform: translate3d(0, 0, 0) rotate(-8deg) scale(1); }
+    50% { transform: translate3d(14px, -22px, 0) rotate(9deg) scale(1.12); }
+}
+@media (max-width: 600px) {
+    html body.christmas-theme #christmas-decor .christmas-float { font-size: 30px !important; }
+}
+
+
+/* =====================================================
+   TROLL INFO — ISOLATION DES 3 CARTES SPÉCIALES
+   Les thèmes globaux ne doivent jamais recolorer les
+   cartes Halloween, Sapphire ou Noël des autres collections.
+===================================================== */
+
+/* HALLOWEEN : sa carte conserve toujours son identité */
+html body #themes-speciaux .halloween-card,
+html body.halloween-theme #themes-speciaux .halloween-card,
+html body.sapphire-theme #themes-speciaux .halloween-card,
+html body.christmas-theme #themes-speciaux .halloween-card {
+    background: linear-gradient(145deg, #20152b, #171018) !important;
+    border: 1px solid #a34ce0 !important;
+    color: #f5e9f5 !important;
+    box-shadow: 0 0 20px #7b22b322 !important;
+}
+html body #themes-speciaux .halloween-card h1,
+html body #themes-speciaux .halloween-card h2,
+html body #themes-speciaux .halloween-card h3,
+html body #themes-speciaux .halloween-card h4 {
+    color: #ff922e !important;
+}
+html body #themes-speciaux .halloween-card p,
+html body #themes-speciaux .halloween-card .theme-status,
+html body #themes-speciaux .halloween-card .theme-label {
+    color: #f5e9f5 !important;
+}
+html body #themes-speciaux .halloween-card .theme-button,
+html body #themes-speciaux .halloween-card button {
+    background: linear-gradient(135deg, #ff7900, #bd3e12) !important;
+    border-color: #ff7900 !important;
+    color: #fff !important;
+}
+
+/* SAPPHIRE : sa carte reste bleue, même sous Halloween ou Noël */
+html body #sapphire-theme-card,
+html body.halloween-theme #sapphire-theme-card,
+html body.sapphire-theme #sapphire-theme-card,
+html body.christmas-theme #sapphire-theme-card {
+    background: linear-gradient(135deg, #081a36, #113969) !important;
+    border: 1px solid #3988c8 !important;
+    color: #e5f5ff !important;
+    box-shadow: 0 0 22px rgba(36, 130, 255, .18) !important;
+}
+html body #sapphire-theme-card h1,
+html body #sapphire-theme-card h2,
+html body #sapphire-theme-card h3,
+html body #sapphire-theme-card h4,
+html body #sapphire-theme-card p,
+html body #sapphire-theme-card .theme-status,
+html body #sapphire-theme-card .theme-label {
+    color: #e5f5ff !important;
+}
+html body #sapphire-theme-card .theme-button,
+html body #sapphire-theme-card button {
+    background: linear-gradient(90deg, #2376d4, #35b7f7) !important;
+    border-color: #8bdcff !important;
+    color: #fff !important;
+}
+
+/* NOËL : sa carte garde son dégradé rouge / sombre / vert */
+html body #christmas-theme-card,
+html body.halloween-theme #christmas-theme-card,
+html body.sapphire-theme #christmas-theme-card,
+html body.christmas-theme #christmas-theme-card {
+    background: linear-gradient(110deg,
+        rgba(132, 12, 38, .98) 0%,
+        rgba(55, 17, 26, .98) 34%,
+        rgba(20, 20, 18, .99) 51%,
+        rgba(8, 78, 39, .98) 100%) !important;
+    border: 1px solid rgba(226, 73, 83, .9) !important;
+    color: #fff3ed !important;
+    box-shadow: 0 0 24px rgba(185, 20, 48, .22),
+                0 0 25px rgba(8, 125, 55, .20),
+                0 12px 30px rgba(0, 0, 0, .30) !important;
+}
+html body #christmas-theme-card h1,
+html body #christmas-theme-card h2,
+html body #christmas-theme-card h3,
+html body #christmas-theme-card h4,
+html body #christmas-theme-card p,
+html body #christmas-theme-card .theme-status,
+html body #christmas-theme-card .theme-label {
+    color: #fff3ed !important;
+}
+html body #christmas-theme-card .theme-button,
+html body #christmas-theme-card button {
+    background: linear-gradient(105deg, #a91632 0%, #541827 48%, #08743b 100%) !important;
+    border: 1px solid rgba(255, 205, 190, .8) !important;
+    color: #fff !important;
+}
+
+
+/* =========================================================
+   NOËL — ANIMATIONS EN ARRIÈRE-PLAN, COMME HALLOWEEN
+   Les emojis restent sur les bords, apparaissent par vagues
+   et ne recouvrent jamais la navigation ni le lecteur audio.
+========================================================= */
+
+/* Le décor est dans la même couche que celui d'Halloween. */
+html body.christmas-theme #christmas-decor {
+    display: block !important;
+    position: fixed !important;
+    inset: 0 !important;
+    z-index: 5 !important;
+    overflow: hidden !important;
+    pointer-events: none !important;
+    user-select: none !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+}
+
+/* Base commune : les animations gèrent aussi l'opacité. */
+html body.christmas-theme #christmas-decor .christmas-float {
+    position: absolute !important;
+    display: block !important;
+    z-index: 0 !important;
+    width: auto !important;
+    height: auto !important;
+    visibility: visible !important;
+    opacity: 0;
+    font-family: "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", sans-serif !important;
+    font-size: clamp(25px, 3.2vw, 43px) !important;
+    line-height: 1 !important;
+    filter: drop-shadow(0 3px 7px rgba(0, 0, 0, .45)) !important;
+    transform-origin: center !important;
+    will-change: transform, opacity;
+    animation-name: christmas-edge-wave !important;
+    animation-timing-function: ease-in-out !important;
+    animation-iteration-count: infinite !important;
+}
+
+/* Répartition uniquement sur les côtés : le centre reste dégagé. */
+html body.christmas-theme #christmas-decor .tree-one { left: 1.5% !important; top: 16% !important; font-size: clamp(34px, 4.5vw, 54px) !important; animation-duration: 31s !important; animation-delay: 0s !important; }
+html body.christmas-theme #christmas-decor .tree-two { right: 1.5% !important; bottom: 13% !important; font-size: clamp(34px, 4.5vw, 54px) !important; animation-duration: 34s !important; animation-delay: 1.2s !important; }
+
+html body.christmas-theme #christmas-decor .santa-one { right: 4% !important; top: 17% !important; animation-duration: 30s !important; animation-delay: 2.4s !important; }
+html body.christmas-theme #christmas-decor .santa-two { left: 4% !important; bottom: 20% !important; animation-duration: 35s !important; animation-delay: 3.6s !important; }
+html body.christmas-theme #christmas-decor .snowman-one { left: 2% !important; bottom: 9% !important; animation-duration: 32s !important; animation-delay: 4.8s !important; }
+
+html body.christmas-theme #christmas-decor .snowflake-one { left: 8% !important; top: 38% !important; animation-duration: 29s !important; animation-delay: 6s !important; }
+html body.christmas-theme #christmas-decor .snowflake-two { right: 8% !important; top: 47% !important; animation-duration: 36s !important; animation-delay: 7.2s !important; }
+html body.christmas-theme #christmas-decor .snowflake-three { right: 3% !important; bottom: 35% !important; animation-duration: 33s !important; animation-delay: 8.4s !important; }
+
+html body.christmas-theme #christmas-decor .gift-one { left: 5% !important; top: 57% !important; animation-duration: 34s !important; animation-delay: 9.6s !important; }
+html body.christmas-theme #christmas-decor .gift-two { right: 5% !important; top: 61% !important; animation-duration: 30s !important; animation-delay: 10.8s !important; }
+html body.christmas-theme #christmas-decor .gift-three { left: 1.5% !important; top: 76% !important; animation-duration: 35s !important; animation-delay: 12s !important; }
+
+html body.christmas-theme #christmas-decor .reindeer-one { right: 1.5% !important; top: 7% !important; animation-duration: 32s !important; animation-delay: 13.2s !important; }
+html body.christmas-theme #christmas-decor .bell-one { left: 7% !important; top: 8% !important; animation-duration: 29s !important; animation-delay: 14.4s !important; }
+html body.christmas-theme #christmas-decor .sock-one { right: 2% !important; top: 78% !important; animation-duration: 36s !important; animation-delay: 15.6s !important; }
+
+html body.christmas-theme #christmas-decor .star-one { left: 2% !important; top: 45% !important; animation-duration: 31s !important; animation-delay: 16.8s !important; }
+html body.christmas-theme #christmas-decor .star-two { right: 2% !important; top: 31% !important; animation-duration: 34s !important; animation-delay: 18s !important; }
+html body.christmas-theme #christmas-decor .star-three { right: 7% !important; bottom: 8% !important; animation-duration: 30s !important; animation-delay: 19.2s !important; }
+
+html body.christmas-theme #christmas-decor .candy-one { left: 3% !important; top: 27% !important; animation-duration: 35s !important; animation-delay: 20.4s !important; }
+html body.christmas-theme #christmas-decor .candy-two { right: 3% !important; top: 55% !important; animation-duration: 32s !important; animation-delay: 21.6s !important; }
+html body.christmas-theme #christmas-decor .hat-one { right: 7% !important; bottom: 22% !important; animation-duration: 29s !important; animation-delay: 22.8s !important; }
+html body.christmas-theme #christmas-decor .helper-one { left: 1.5% !important; top: 8% !important; animation-duration: 36s !important; animation-delay: 24s !important; }
+
+html body.christmas-theme #christmas-decor .sleigh-one { right: 1.5% !important; top: 36% !important; animation-duration: 33s !important; animation-delay: 25.2s !important; }
+html body.christmas-theme #christmas-decor .scarf-one { left: 6% !important; bottom: 25% !important; animation-duration: 30s !important; animation-delay: 26.4s !important; }
+html body.christmas-theme #christmas-decor .gloves-one { right: 6% !important; top: 8% !important; animation-duration: 35s !important; animation-delay: 27.6s !important; }
+html body.christmas-theme #christmas-decor .candle-one { left: 2% !important; top: 67% !important; animation-duration: 31s !important; animation-delay: 28.8s !important; }
+html body.christmas-theme #christmas-decor .elf-one { right: 4% !important; bottom: 7% !important; animation-duration: 34s !important; animation-delay: 30s !important; }
+html body.christmas-theme #christmas-decor .cookie-one { left: 4% !important; top: 84% !important; animation-duration: 32s !important; animation-delay: 31.2s !important; }
+html body.christmas-theme #christmas-decor .milk-one { right: 4% !important; top: 84% !important; animation-duration: 36s !important; animation-delay: 32.4s !important; }
+
+/* Apparition douce, petit mouvement flottant, puis disparition.
+   La courte fenêtre visible évite d'avoir tous les emojis ensemble. */
+@keyframes christmas-edge-wave {
+    0%, 15%, 36%, 100% {
+        opacity: 0;
+        transform: translate3d(0, 10px, 0) rotate(-8deg) scale(.88);
+    }
+    19% {
+        opacity: .75;
+        transform: translate3d(4px, 0, 0) rotate(2deg) scale(1);
+    }
+    25% {
+        opacity: .82;
+        transform: translate3d(-5px, -13px, 0) rotate(8deg) scale(1.06);
+    }
+    31% {
+        opacity: .55;
+        transform: translate3d(3px, -5px, 0) rotate(-4deg) scale(.98);
+    }
+}
+
+@media (max-width: 600px) {
+    html body.christmas-theme #christmas-decor .christmas-float {
+        font-size: 27px !important;
+    }
+    html body.christmas-theme #christmas-decor .tree {
+        font-size: 36px !important;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html body.christmas-theme #christmas-decor .christmas-float {
+        animation: none !important;
+        opacity: .28;
+        transform: none !important;
+    }
+}
+
+
+
+/* =========================================================
+   CORRECTION FINALE NOËL — DÉCOR EN ARRIÈRE-PLAN + MENU PRÉSERVÉ
+   Cette section doit rester tout à la fin du fichier.
+========================================================= */
+
+/* Les décorations restent derrière le contenu du site. */
+html body.christmas-theme #christmas-decor {
+    display: block !important;
+    position: fixed !important;
+    inset: 0 !important;
+    z-index: 5 !important;
+    overflow: hidden !important;
+    pointer-events: none !important;
+    user-select: none !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+}
+
+/* Le contenu, les cartes et le pied de page passent devant les emojis. */
+html body.christmas-theme main {
+    position: relative !important;
+    z-index: 10 !important;
+}
+html body.christmas-theme .footer,
+html body.christmas-theme footer {
+    position: relative !important;
+    z-index: 10 !important;
+}
+html body.christmas-theme .header {
+    z-index: 100 !important;
+}
+
+/* Les emojis sont masqués uniquement entre deux apparitions.
+   Chaque élément garde son propre rythme et son propre décalage. */
+html body.christmas-theme #christmas-decor .christmas-float {
+    position: absolute !important;
+    z-index: 0 !important;
+    display: block !important;
+    visibility: visible !important;
+    opacity: 0;
+    animation-name: christmas-edge-wave !important;
+    animation-timing-function: ease-in-out !important;
+    animation-iteration-count: infinite !important;
+    will-change: transform, opacity;
+}
+
+/* La spécificité renforcée empêche l'ancienne règle générale
+   de remettre tous les emojis sur la même animation de 5,5 secondes. */
+html body.christmas-theme #christmas-decor .christmas-float.tree-one { animation-duration: 31s !important; animation-delay: 0s !important; }
+html body.christmas-theme #christmas-decor .christmas-float.tree-two { animation-duration: 34s !important; animation-delay: 1.2s !important; }
+html body.christmas-theme #christmas-decor .christmas-float.santa-one { animation-duration: 30s !important; animation-delay: 2.4s !important; }
+html body.christmas-theme #christmas-decor .christmas-float.santa-two { animation-duration: 35s !important; animation-delay: 3.6s !important; }
+html body.christmas-theme #christmas-decor .christmas-float.snowman-one { animation-duration: 32s !important; animation-delay: 4.8s !important; }
+html body.christmas-theme #christmas-decor .christmas-float.snowflake-one { animation-duration: 29s !important; animation-delay: 6s !important; }
+html body.christmas-theme #christmas-decor .christmas-float.snowflake-two { animation-duration: 36s !important; animation-delay: 7.2s !important; }
+html body.christmas-theme #christmas-decor .christmas-float.snowflake-three { animation-duration: 33s !important; animation-delay: 8.4s !important; }
+html body.christmas-theme #christmas-decor .christmas-float.gift-one { animation-duration: 34s !important; animation-delay: 9.6s !important; }
+html body.christmas-theme #christmas-decor .christmas-float.gift-two { animation-duration: 30s !important; animation-delay: 10.8s !important; }
+html body.christmas-theme #christmas-decor .christmas-float.gift-three { animation-duration: 35s !important; animation-delay: 12s !important; }
+html body.christmas-theme #christmas-decor .christmas-float.reindeer-one { animation-duration: 32s !important; animation-delay: 13.2s !important; }
+html body.christmas-theme #christmas-decor .christmas-float.bell-one { animation-duration: 29s !important; animation-delay: 14.4s !important; }
+html body.christmas-theme #christmas-decor .christmas-float.sock-one { animation-duration: 36s !important; animation-delay: 15.6s !important; }
+html body.christmas-theme #christmas-decor .christmas-float.star-one { animation-duration: 31s !important; animation-delay: 16.8s !important; }
+html body.christmas-theme #christmas-decor .christmas-float.star-two { animation-duration: 34s !important; animation-delay: 18s !important; }
+html body.christmas-theme #christmas-decor .christmas-float.star-three { animation-duration: 30s !important; animation-delay: 19.2s !important; }
+html body.christmas-theme #christmas-decor .christmas-float.candy-one { animation-duration: 35s !important; animation-delay: 20.4s !important; }
+html body.christmas-theme #christmas-decor .christmas-float.candy-two { animation-duration: 32s !important; animation-delay: 21.6s !important; }
+html body.christmas-theme #christmas-decor .christmas-float.hat-one { animation-duration: 29s !important; animation-delay: 22.8s !important; }
+html body.christmas-theme #christmas-decor .christmas-float.helper-one { animation-duration: 36s !important; animation-delay: 24s !important; }
+html body.christmas-theme #christmas-decor .christmas-float.sleigh-one { animation-duration: 33s !important; animation-delay: 25.2s !important; }
+html body.christmas-theme #christmas-decor .christmas-float.scarf-one { animation-duration: 30s !important; animation-delay: 26.4s !important; }
+html body.christmas-theme #christmas-decor .christmas-float.gloves-one { animation-duration: 35s !important; animation-delay: 27.6s !important; }
+html body.christmas-theme #christmas-decor .christmas-float.candle-one { animation-duration: 31s !important; animation-delay: 28.8s !important; }
+html body.christmas-theme #christmas-decor .christmas-float.elf-one { animation-duration: 34s !important; animation-delay: 30s !important; }
+html body.christmas-theme #christmas-decor .christmas-float.cookie-one { animation-duration: 32s !important; animation-delay: 31.2s !important; }
+html body.christmas-theme #christmas-decor .christmas-float.milk-one { animation-duration: 36s !important; animation-delay: 32.4s !important; }
+
+/* Les boutons du menu des thèmes spéciaux gardent leur apparence habituelle. */
+html body.christmas-theme .special-themes-menu-item,
+html body.christmas-theme .special-theme-link {
+    background: #080d19 !important;
+    color: #f5f7fc !important;
+    border-color: rgba(100, 150, 220, 0.25) !important;
+}
+
+/* Pas de survol rouge/vert sur Halloween, Sapphire ou le menu spécial. */
+html body.christmas-theme .special-themes-menu-item:hover,
+html body.christmas-theme .special-theme-link:hover {
+    background: rgba(128, 128, 128, 0.15) !important;
+    color: #ffffff !important;
+    border-color: rgba(100, 150, 220, 0.45) !important;
+    transform: translateX(3px);
+}
+
+
+/* =========================================================
+   TROLL INFO — CORRECTION NOËL (VERSION PROPRE)
+   Navigation indépendante, décor visible et expérience sans vert.
+========================================================= */
+
+/* 1. NAVIGATION : reprendre les couleurs neutres d'origine.
+   Aucun dégradé rouge/vert de Noël ne doit toucher le menu. */
+html body.christmas-theme .header {
+    background: rgba(2, 4, 10, 0.76) !important;
+    border-bottom: 1px solid rgba(100, 150, 220, 0.10) !important;
+    box-shadow: none !important;
+}
+html body.christmas-theme .brand,
+html body.christmas-theme .brand span {
+    color: #ffffff !important;
+}
+html body.christmas-theme .navigation {
+    background: rgba(5, 10, 22, 0.97) !important;
+    border: 1px solid rgba(100, 150, 220, 0.30) !important;
+    box-shadow: 0 18px 50px rgba(0, 0, 0, 0.4) !important;
+}
+html body.christmas-theme .navigation a {
+    color: #c5cede !important;
+    background: transparent !important;
+    border: 1px solid transparent !important;
+}
+html body.christmas-theme .navigation a:hover {
+    color: #ffffff !important;
+    background: rgba(100, 150, 220, 0.14) !important;
+    border-color: rgba(100, 150, 220, 0.30) !important;
+}
+html body.christmas-theme .navigation .theme-picker,
+html body.christmas-theme .navigation .theme-picker span {
+    color: #c5cede !important;
+}
+html body.christmas-theme #theme-select {
+    color: #ffffff !important;
+    background: #080d19 !important;
+    border: 1px solid rgba(100, 150, 220, 0.60) !important;
+    box-shadow: none !important;
+}
+html body.christmas-theme .navigation #special-themes-toggle,
+html body.christmas-theme .navigation #special-themes-submenu .special-theme-link {
+    color: #f5f7fc !important;
+    background: #080d19 !important;
+    border: 1px solid rgba(100, 150, 220, 0.25) !important;
+    box-shadow: none !important;
+    filter: none !important;
+}
+html body.christmas-theme .navigation #special-themes-toggle:hover,
+html body.christmas-theme .navigation #special-themes-submenu .special-theme-link:hover {
+    color: #ffffff !important;
+    background: rgba(100, 150, 220, 0.15) !important;
+    border-color: rgba(100, 150, 220, 0.45) !important;
+}
+html body.christmas-theme .menu-button {
+    background: transparent !important;
+    border: 1px solid transparent !important;
+    box-shadow: none !important;
+}
+html body.christmas-theme .menu-button span {
+    background: #ffffff !important;
+}
+
+/* 2. MON EXPÉRIENCE : les commandes du carrousel n'ont
+   plus de longue bande rouge/noire derrière les flèches. */
+html body.christmas-theme #experience .experience-carousel-controls {
+    background: transparent !important;
+    border: 0 !important;
+    outline: 0 !important;
+    box-shadow: none !important;
+    padding: 5px 0 10px !important;
+}
+html body.christmas-theme #experience .experience-carousel-title {
+    color: #e6d9d8 !important;
+    background: transparent !important;
+    border: 0 !important;
+    box-shadow: none !important;
+}
+html body.christmas-theme #experience .experience-carousel-arrow {
+    color: #fff4ed !important;
+    background: linear-gradient(135deg, #941a35, #35151d) !important;
+    border: 1px solid rgba(232, 126, 117, .72) !important;
+    box-shadow: none !important;
+}
+html body.christmas-theme #experience .experience-carousel-arrow:hover {
+    background: linear-gradient(135deg, #ad2441, #4a1a25) !important;
+    border-color: #e87e75 !important;
+}
+
+/* Les trois expériences reprennent le style sombre d'Halloween,
+   recoloré en rouge et noir : aucune bordure verte. */
+html body.christmas-theme #experience .experience-card {
+    color: #fff2eb !important;
+    background: linear-gradient(145deg, #30131c, #171018 68%, #100d0e) !important;
+    border: 1px solid rgba(190, 65, 75, .62) !important;
+    box-shadow: 0 0 20px rgba(145, 20, 42, .12) !important;
+}
+html body.christmas-theme #experience .experience-card:hover {
+    border-color: rgba(226, 95, 103, .78) !important;
+    box-shadow: 0 0 22px rgba(145, 20, 42, .18) !important;
+}
+
+/* En-têtes et étiquettes : aucun grand encadré derrière le texte. */
+html body.christmas-theme #experience .experience-card-header {
+    background: transparent !important;
+    border: 0 !important;
+    outline: 0 !important;
+    box-shadow: none !important;
+}
+html body.christmas-theme #experience .project-tag {
+    color: #ffd2d0 !important;
+    background: rgba(125, 18, 39, .20) !important;
+    border: 1px solid rgba(205, 72, 80, .42) !important;
+    box-shadow: none !important;
+}
+html body.christmas-theme #experience .experience-current-tag,
+html body.christmas-theme #experience .experience-old-tag {
+    color: #fff0e8 !important;
+    background: rgba(125, 18, 39, .30) !important;
+    border: 1px solid rgba(205, 72, 80, .52) !important;
+    box-shadow: none !important;
+}
+
+/* Blocs de détails : fond discret, accents rouges, jamais verts. */
+html body.christmas-theme #experience .experience-stat,
+html body.christmas-theme #experience .experience-role,
+html body.christmas-theme #experience .experience-reviews,
+html body.christmas-theme #experience .experience-upcoming,
+html body.christmas-theme #experience .review-card {
+    color: #fff2eb !important;
+    background: rgba(16, 10, 13, .52) !important;
+    border-color: rgba(190, 65, 75, .35) !important;
+    box-shadow: none !important;
+}
+html body.christmas-theme #experience .experience-stat strong,
+html body.christmas-theme #experience .experience-role strong,
+html body.christmas-theme #experience .experience-reviews h4 {
+    color: #ffd2d0 !important;
+}
+html body.christmas-theme #experience .experience-divider,
+html body.christmas-theme #experience .separator {
+    background: linear-gradient(90deg, transparent, rgba(205, 72, 80, .65), transparent) !important;
+    border-color: rgba(190, 65, 75, .25) !important;
+}
+
+/* 3. DÉCOR DE NOËL : visible, derrière le contenu.
+   L'opacité reste animable par @keyframes (pas de !important). */
+html body.christmas-theme #christmas-decor {
+    display: block !important;
+    position: fixed !important;
+    inset: 0 !important;
+    z-index: 5 !important;
+    overflow: hidden !important;
+    pointer-events: none !important;
+    user-select: none !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+}
+html body.christmas-theme #christmas-decor .christmas-float {
+    position: absolute !important;
+    display: block !important;
+    z-index: 0 !important;
+    width: auto !important;
+    height: auto !important;
+    visibility: visible !important;
+    opacity: 0;
+    font-family: "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", sans-serif !important;
+    font-size: clamp(25px, 3.2vw, 43px) !important;
+    line-height: 1 !important;
+    filter: drop-shadow(0 3px 7px rgba(0, 0, 0, .45)) !important;
+    transform-origin: center !important;
+    will-change: transform, opacity;
+    animation-name: christmas-edge-wave !important;
+    animation-timing-function: ease-in-out !important;
+    animation-iteration-count: infinite !important;
+}
+
+/* Positions sur les bords, pour laisser le centre libre. */
+html body.christmas-theme #christmas-decor .tree-one { left: 1.5% !important; top: 16% !important; font-size: clamp(34px, 4.5vw, 54px) !important; animation-duration: 31s !important; animation-delay: 0s !important; }
+html body.christmas-theme #christmas-decor .tree-two { right: 1.5% !important; bottom: 13% !important; font-size: clamp(34px, 4.5vw, 54px) !important; animation-duration: 34s !important; animation-delay: 1.2s !important; }
+html body.christmas-theme #christmas-decor .santa-one { right: 4% !important; top: 17% !important; animation-duration: 30s !important; animation-delay: 2.4s !important; }
+html body.christmas-theme #christmas-decor .santa-two { left: 4% !important; bottom: 20% !important; animation-duration: 35s !important; animation-delay: 3.6s !important; }
+html body.christmas-theme #christmas-decor .snowman-one { left: 2% !important; bottom: 9% !important; animation-duration: 32s !important; animation-delay: 4.8s !important; }
+html body.christmas-theme #christmas-decor .snowflake-one { left: 8% !important; top: 38% !important; animation-duration: 29s !important; animation-delay: 6s !important; }
+html body.christmas-theme #christmas-decor .snowflake-two { right: 8% !important; top: 47% !important; animation-duration: 36s !important; animation-delay: 7.2s !important; }
+html body.christmas-theme #christmas-decor .snowflake-three { right: 3% !important; bottom: 35% !important; animation-duration: 33s !important; animation-delay: 8.4s !important; }
+html body.christmas-theme #christmas-decor .gift-one { left: 5% !important; top: 57% !important; animation-duration: 34s !important; animation-delay: 9.6s !important; }
+html body.christmas-theme #christmas-decor .gift-two { right: 5% !important; top: 61% !important; animation-duration: 30s !important; animation-delay: 10.8s !important; }
+html body.christmas-theme #christmas-decor .gift-three { left: 1.5% !important; top: 76% !important; animation-duration: 35s !important; animation-delay: 12s !important; }
+html body.christmas-theme #christmas-decor .reindeer-one { right: 1.5% !important; top: 7% !important; animation-duration: 32s !important; animation-delay: 13.2s !important; }
+html body.christmas-theme #christmas-decor .bell-one { left: 7% !important; top: 8% !important; animation-duration: 29s !important; animation-delay: 14.4s !important; }
+html body.christmas-theme #christmas-decor .sock-one { right: 2% !important; top: 78% !important; animation-duration: 36s !important; animation-delay: 15.6s !important; }
+html body.christmas-theme #christmas-decor .star-one { left: 2% !important; top: 45% !important; animation-duration: 31s !important; animation-delay: 16.8s !important; }
+html body.christmas-theme #christmas-decor .star-two { right: 2% !important; top: 31% !important; animation-duration: 34s !important; animation-delay: 18s !important; }
+html body.christmas-theme #christmas-decor .star-three { right: 7% !important; bottom: 8% !important; animation-duration: 30s !important; animation-delay: 19.2s !important; }
+html body.christmas-theme #christmas-decor .candy-one { left: 3% !important; top: 27% !important; animation-duration: 35s !important; animation-delay: 20.4s !important; }
+html body.christmas-theme #christmas-decor .candy-two { right: 3% !important; top: 55% !important; animation-duration: 32s !important; animation-delay: 21.6s !important; }
+html body.christmas-theme #christmas-decor .hat-one { right: 7% !important; bottom: 22% !important; animation-duration: 29s !important; animation-delay: 22.8s !important; }
+html body.christmas-theme #christmas-decor .helper-one { left: 1.5% !important; top: 8% !important; animation-duration: 36s !important; animation-delay: 24s !important; }
+html body.christmas-theme #christmas-decor .sleigh-one { right: 1.5% !important; top: 36% !important; animation-duration: 33s !important; animation-delay: 25.2s !important; }
+html body.christmas-theme #christmas-decor .scarf-one { left: 6% !important; bottom: 25% !important; animation-duration: 30s !important; animation-delay: 26.4s !important; }
+html body.christmas-theme #christmas-decor .gloves-one { right: 6% !important; top: 8% !important; animation-duration: 35s !important; animation-delay: 27.6s !important; }
+html body.christmas-theme #christmas-decor .candle-one { left: 2% !important; top: 67% !important; animation-duration: 31s !important; animation-delay: 28.8s !important; }
+html body.christmas-theme #christmas-decor .elf-one { right: 4% !important; bottom: 7% !important; animation-duration: 34s !important; animation-delay: 30s !important; }
+html body.christmas-theme #christmas-decor .cookie-one { left: 4% !important; top: 84% !important; animation-duration: 32s !important; animation-delay: 31.2s !important; }
+html body.christmas-theme #christmas-decor .milk-one { right: 4% !important; top: 84% !important; animation-duration: 36s !important; animation-delay: 32.4s !important; }
+
+@keyframes christmas-edge-wave {
+    0%, 15%, 36%, 100% {
+        opacity: 0;
+        transform: translate3d(0, 10px, 0) rotate(-8deg) scale(.88);
+    }
+    19% {
+        opacity: .75;
+        transform: translate3d(4px, 0, 0) rotate(2deg) scale(1);
+    }
+    25% {
+        opacity: .82;
+        transform: translate3d(-5px, -13px, 0) rotate(8deg) scale(1.06);
+    }
+    31% {
+        opacity: .55;
+        transform: translate3d(3px, -5px, 0) rotate(-4deg) scale(.98);
+    }
+}
+@media (max-width: 600px) {
+    html body.christmas-theme #christmas-decor .christmas-float { font-size: 27px !important; }
+    html body.christmas-theme #christmas-decor .tree { font-size: 36px !important; }
+}
+@media (prefers-reduced-motion: reduce) {
+    html body.christmas-theme #christmas-decor .christmas-float {
+        animation: none !important;
+        opacity: .28 !important;
+        transform: none !important;
+    }
+}
+
+/* Les contenus restent devant les décorations. */
+html body.christmas-theme main,
+html body.christmas-theme footer,
+html body.christmas-theme .footer {
+    position: relative !important;
+    z-index: 10 !important;
+}
+html body.christmas-theme .header {
+    position: fixed !important;
+    z-index: 100 !important;
+}
+
+
+/* CORRECTION CIBLÉE — ZONE TÉMOIGNAGE
+   Le fond noir venait du fond ajouté directement à .experience-reviews.
+   On garde uniquement le cadre de la citation (.review-card). */
+html body.christmas-theme #experience .experience-reviews,
+html body.christmas-theme #experience .experience-reviews > .eyebrow,
+html body.christmas-theme #experience .experience-reviews > h4 {
+    background: transparent !important;
+    border: 0 !important;
+    outline: 0 !important;
+    box-shadow: none !important;
+}
+html body.christmas-theme #experience .experience-reviews {
+    padding: 0 !important;
+}
+html body.christmas-theme #experience .experience-reviews > .eyebrow {
+    padding: 0 !important;
+}
+html body.christmas-theme #experience .experience-reviews > h4 {
+    padding: 0 !important;
+}
+html body.christmas-theme #experience .experience-reviews .review-card {
+    background: rgba(0, 0, 0, .12) !important;
+    border: 1px solid rgba(190, 65, 75, .35) !important;
+    box-shadow: none !important;
+}
+
+
+/* NOËL — ANIMATIONS CONTINUES, PLUS NOMBREUSES ET DÉPHASÉES */
+html body.christmas-theme #christmas-decor {
+    display: block !important;
+    position: fixed !important;
+    inset: 0 !important;
+    z-index: 5 !important;
+    overflow: hidden !important;
+    pointer-events: none !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+}
+html body.christmas-theme #christmas-decor .christmas-float.float-item {
+    position: absolute !important;
+    display: block !important;
+    z-index: 0 !important;
+    width: auto !important;
+    height: auto !important;
+    visibility: visible !important;
+    opacity: .62 !important;
+    font-family: "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", sans-serif !important;
+    font-size: clamp(24px, 3vw, 36px) !important;
+    line-height: 1 !important;
+    filter: drop-shadow(0 3px 7px rgba(0,0,0,.42)) !important;
+    will-change: transform;
+    animation-name: christmas-drift-continuous !important;
+    animation-timing-function: ease-in-out !important;
+    animation-iteration-count: infinite !important;
+    animation-direction: alternate !important;
+}
+/* Chaque élément a un rythme et une phase différents :
+   aucun grand temps mort et pas de redémarrage collectif. */
+html body.christmas-theme #christmas-decor .float-item:nth-child(6n+1) { animation-duration: 7.4s !important; animation-delay: -1.3s !important; }
+html body.christmas-theme #christmas-decor .float-item:nth-child(6n+2) { animation-duration: 9.1s !important; animation-delay: -4.7s !important; }
+html body.christmas-theme #christmas-decor .float-item:nth-child(6n+3) { animation-duration: 8.2s !important; animation-delay: -6.1s !important; }
+html body.christmas-theme #christmas-decor .float-item:nth-child(6n+4) { animation-duration: 10.3s !important; animation-delay: -2.8s !important; }
+html body.christmas-theme #christmas-decor .float-item:nth-child(6n+5) { animation-duration: 7.9s !important; animation-delay: -5.4s !important; }
+html body.christmas-theme #christmas-decor .float-item:nth-child(6n) { animation-duration: 9.6s !important; animation-delay: -3.6s !important; }
+
+@keyframes christmas-drift-continuous {
+    0%   { transform: translate3d(-5px, -9px, 0) rotate(-9deg) scale(.94); }
+    25%  { transform: translate3d(7px, 3px, 0) rotate(5deg) scale(1.03); }
+    50%  { transform: translate3d(-3px, 12px, 0) rotate(11deg) scale(.98); }
+    75%  { transform: translate3d(6px, -4px, 0) rotate(-5deg) scale(1.05); }
+    100% { transform: translate3d(-5px, -9px, 0) rotate(-9deg) scale(.94); }
+}
+@media (max-width: 600px) {
+    html body.christmas-theme #christmas-decor .christmas-float.float-item {
+        font-size: 25px !important;
+        opacity: .55 !important;
+    }
+}
+@media (prefers-reduced-motion: reduce) {
+    html body.christmas-theme #christmas-decor .christmas-float.float-item {
+        animation: none !important;
+        transform: none !important;
+    }
 }

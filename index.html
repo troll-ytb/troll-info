@@ -25,6 +25,16 @@
         <span class="halloween-spark spark-two">✧</span>
     </div>
 
+    <!-- Décorations de Noël : visibles uniquement quand le thème est activé -->
+    <div id="christmas-decor" aria-hidden="true">
+  <span class="christmas-float tree tree-one">🎄</span>
+  <span class="christmas-float santa santa-one">🎅</span>
+  <span class="christmas-float snowman snowman-one">⛄</span>
+  <span class="christmas-float snowflake snowflake-one">❄️</span>
+  <span class="christmas-float gift gift-one">🎁</span>
+  <span class="christmas-float santa santa-two">🧑‍🎄</span>
+</div>
+
 
     <!-- EN-TÊTE -->
     <header class="header">
@@ -72,6 +82,10 @@
                 <br>
                 <button type="button" class="special-theme-link" id="sapphire-menu-link">
                     💎 #2 Sapphire
+                </button>
+                <br>
+                <button type="button" class="special-theme-link" id="christmas-menu-link" hidden>
+                    🎄 #3 Noël
                 </button>
             </div>
 
@@ -152,7 +166,7 @@
 
         <section class="special-themes" id="themes-speciaux">
             <div class="special-header">
-                <span class="special-badge">ÉDITION LIMITÉE</span>
+                <span class="special-badge">ÉDITION LIMITÉE #1</span>
                 <h2>🎃 Thèmes spéciaux</h2>
                 <p>Débloque des thèmes exclusifs au fil des événements !</p>
             </div>
@@ -161,7 +175,7 @@
                 <div class="theme-icon">🎃</div>
 
                 <div class="theme-info">
-                    <span class="theme-label">ÉDITION HALLOWEEN 2026</span>
+                    <span class="theme-label">ÉDITION DE HALLOWEEN 2026</span>
                     <h3>Halloween</h3>
                     <p>
                         Une ambiance sombre, des couleurs orange et violettes
@@ -247,6 +261,33 @@
 
         </section>
 
+        <!-- ========== COLLECTION NOËL ========== -->
+        <section class="special-themes christmas-collection" id="christmas-collection">
+            <div class="special-header">
+                <span class="special-badge">ÉDITION LIMITÉE #3</span>
+                <h2>🎄 Collection de Noël</h2>
+                <p>Une troisième collection indépendante, avec son ambiance hivernale et ses décorations animées !</p>
+            </div>
+
+            <article class="theme-card christmas-card" id="christmas-theme-card">
+                <div class="theme-icon">🎄</div>
+                <div class="theme-info">
+                    <span class="theme-label">ÉDITION DE NOËL 2026</span>
+                    <h3>Noël</h3>
+                    <p>
+                        Une ambiance hivernale, des lumières chaleureuses et une musique exclusive
+                        pour célébrer les fêtes sur Troll Info !
+                    </p>
+                </div>
+                <button id="claim-christmas" class="theme-button" type="button">
+                    🎁 Débloquer le thème de Noël
+                </button>
+                <p id="christmas-status" class="theme-status" aria-live="polite">
+                    🔒 Thème verrouillé
+                </p>
+            </article>
+        </section>
+
 
         <!-- ========== FENÊTRE DE DÉCOUVERTE ========== -->
         <div id="sapphire-secret" class="sapphire-overlay" hidden>
@@ -267,7 +308,7 @@
 
                 <h2 id="sapphire-dialog-title">💎 Sapphire découvert !</h2>
                 <p>Bravo ! Tu as découvert le thème secret Sapphire.</p>
-                <p>Un clin d'œil à Matix, responsable modération de Cit !</p>
+                <p>Un clin d'œil à Nixo, responsable modération de Cit !</p>
 
                 <button id="sapphire-activate" class="sapphire-activate" type="button">
                     💙 Activer mon thème
@@ -701,15 +742,15 @@
                                     <span class="project-tag">DISCORD · MODÉRATION</span>
                                     <h3>Cit</h3>
                                 </div>
-                                <button type="button" id="cit-secret-trigger" class="experience-test-tag">
-                                    EN TEST
+                                <button type="button" id="cit-secret-trigger" class="experience-current-tag">
+                                    EN COURS
                                 </button>
                             </div>
 
                             <p class="experience-description">
-                                Modérateur test au sein du serveur Discord communautaire
-                                du YouTubeur Cit. Une nouvelle expérience qui me permet
-                                de mettre à profit mes compétences en modération.
+                                Modérateur au sein du serveur Discord communautaire
+                                du YouTubeur Cit. Cette expérience me permet de contribuer
+                                à la modération et au bon fonctionnement de la communauté.
                             </p>
 
                             <div class="experience-stats">
@@ -720,13 +761,35 @@
                             </div>
 
                             <div class="experience-role">
-                                <strong>🛡️ Mon rôle de Modérateur test</strong>
+                                <strong>🛡️ Mon rôle de Modérateur</strong>
                                 <p>
                                     Participation à la modération, accompagnement des membres
                                     et contribution au bon fonctionnement de la communauté.
                                 </p>
                             </div>
-                            <br>
+                            <div class="experience-divider"></div>
+
+                            <div class="experience-reviews">
+                                <p class="eyebrow">TÉMOIGNAGE</p>
+                                <h4>Retour d'un responsable de modération</h4>
+
+                                <article class="review-card">
+                                    <div class="review-header">
+                                        <div class="review-avatar">N</div>
+
+                                        <div class="review-author">
+                                            <strong>Nixo</strong>
+                                            <span>Responsable de modération</span>
+                                        </div>
+
+                                        <span class="review-quote-mark">“</span>
+                                    </div>
+
+                                    <blockquote>
+                                        Troll est une personne exceptionnelle, toujours à l’écoute et prête à répondre aux besoins de chacun. Si vous avez besoin de lui, il est toujours disponible pour vous aider !
+                                    </blockquote>
+                                </article>
+                            </div>
 
                             <a class="experience-button" href="https://discord.gg/GrN8wdNDmC" target="_blank"
                                 rel="noopener noreferrer">
@@ -1038,6 +1101,7 @@
                     <option value="phonk">🔥 Phonk</option>
                     <option value="chill">🌙 Chill</option>
                     <option value="cyberpunk">🌆 Cyberpunk</option>
+                    <option value="special" id="music-special-option">🎉 Fêtes & éditions limitées</option>
                 </select>
             </label>
 
@@ -1171,6 +1235,7 @@
             // Halloween et Sapphire : navigation identique
             const specialLinks = [
                 ["halloween-menu-link", "themes-speciaux"],
+                ["christmas-menu-link", "christmas-collection"],
                 ["sapphire-menu-link", "sapphire-collection"]
             ];
 
@@ -1229,6 +1294,7 @@
             const button = document.getElementById("claim-halloween");
             const status = document.getElementById("halloween-status");
             const cardSection = document.getElementById("themes-speciaux");
+            const halloweenCard = cardSection?.querySelector(".halloween-card");
             const menuLink = document.getElementById("halloween-menu-link");
             const specialToggle = document.getElementById("special-themes-toggle");
             const specialSubmenu = document.getElementById("special-themes-submenu");
@@ -1265,15 +1331,10 @@
             const unlocked = read(unlockKey);
             let active = unlocked && read(themeKey);
 
-            if (cardSection) cardSection.hidden = !unlocked;
+            if (halloweenCard) halloweenCard.hidden = !unlocked;
             if (menuLink) menuLink.hidden = !unlocked;
 
             if (!unlocked) {
-                save(themeKey, false);
-            }
-
-            if (read("troll-info-sapphire-active")) {
-                active = false;
                 save(themeKey, false);
             }
 
@@ -1299,10 +1360,25 @@
                 }
             }
 
+            // Un seul thème spécial peut être actif à la fois.
+            // L'activation d'un autre thème désactive automatiquement Halloween.
+            const syncHalloween = event => {
+                active = unlocked && event.type === "troll-info:activate-halloween";
+                save(themeKey, active);
+                updateButton();
+                window.dispatchEvent(new CustomEvent("troll-info:special-theme-updated"));
+            };
+
+            window.addEventListener("troll-info:activate-halloween", syncHalloween);
+            window.addEventListener("troll-info:activate-christmas", syncHalloween);
+            window.addEventListener("troll-info:activate-sapphire", syncHalloween);
+
             button.addEventListener("click", () => {
                 if (!unlocked) return;
 
                 active = !active;
+
+                save(themeKey, active);
 
                 if (active) {
                     window.dispatchEvent(
@@ -1310,19 +1386,112 @@
                     );
                 }
 
-                save(themeKey, active);
                 updateButton();
-            });
-
-            window.addEventListener("troll-info:activate-sapphire", () => {
-                active = false;
-                save(themeKey, false);
-                updateButton();
+                window.dispatchEvent(new CustomEvent("troll-info:special-theme-updated"));
             });
 
             updateButton();
         })();
 
+
+        /* =========================================
+           4B. NOËL — ÉDITION LIMITÉE 2026
+           Déblocage jusqu'au 1er janvier 2027.
+           Les personnes déjà débloquées gardent le thème.
+        ========================================= */
+        (() => {
+            const section = document.getElementById("christmas-collection");
+            const card = document.getElementById("christmas-theme-card");
+            const button = document.getElementById("claim-christmas");
+            const status = document.getElementById("christmas-status");
+            const menuLink = document.getElementById("christmas-menu-link");
+
+            if (!section || !card || !button || !status) return;
+
+            const UNLOCK_KEY = "troll-info-christmas-unlocked";
+            const ACTIVE_KEY = "troll-info-christmas-active";
+            // Le thème peut être réclamé jusqu'à la fin du 1er janvier 2027 (heure de Paris).
+            const CLAIM_DEADLINE = new Date("2027-01-02T00:00:00+01:00");
+            const claimIsOpen = () => Date.now() < CLAIM_DEADLINE.getTime();
+
+            const read = key => {
+                try { return localStorage.getItem(key) === "true"; }
+                catch { return false; }
+            };
+            const save = (key, value) => {
+                try { localStorage.setItem(key, String(value)); } catch { }
+            };
+
+            let unlocked = read(UNLOCK_KEY);
+            let active = unlocked && read(ACTIVE_KEY);
+
+            function render() {
+                const claimOpen = claimIsOpen();
+                card.hidden = !unlocked && !claimOpen;
+                if (menuLink) menuLink.hidden = !unlocked;
+
+                document.body.classList.toggle("christmas-theme", unlocked && active);
+
+                if (!unlocked) {
+                    button.hidden = !claimOpen;
+                    status.textContent = claimOpen
+                        ? "🔒 Thème verrouillé — édition disponible jusqu'au 1er janvier 2027"
+                        : "🎄 Édition terminée — récompense indisponible";
+                } else {
+                    button.hidden = false;
+                    button.textContent = active
+                        ? "☀️ Désactiver le thème de Noël"
+                        : "🎄 Activer le thème de Noël";
+                    status.textContent = active
+                        ? "🎄 Thème de Noël activé !"
+                        : "🔓 Thème de Noël débloqué !";
+                }
+
+            }
+
+            // L'activation d'un autre thème coupe automatiquement Noël.
+            const syncChristmas = event => {
+                active = unlocked && event.type === "troll-info:activate-christmas";
+                save(ACTIVE_KEY, active);
+                render();
+            };
+
+            window.addEventListener("troll-info:activate-halloween", syncChristmas);
+            window.addEventListener("troll-info:activate-christmas", syncChristmas);
+            window.addEventListener("troll-info:activate-sapphire", syncChristmas);
+
+            button.addEventListener("click", () => {
+                if (!unlocked) {
+                    if (!claimIsOpen()) {
+                        render();
+                        return;
+                    }
+                    save(UNLOCK_KEY, true);
+                    // Le premier clic débloque et active directement le thème.
+                    unlocked = true;
+                    active = true;
+                } else {
+                    active = !active;
+                }
+
+                save(ACTIVE_KEY, active);
+                if (active) {
+                    window.dispatchEvent(new CustomEvent("troll-info:activate-christmas"));
+                }
+                render();
+                window.dispatchEvent(new CustomEvent("troll-info:special-theme-updated"));
+            });
+
+            render();
+            const timeUntilDeadline = CLAIM_DEADLINE.getTime() - Date.now();
+            if (timeUntilDeadline > 0) {
+                setTimeout(() => {
+                    render();
+                    window.dispatchEvent(new CustomEvent("troll-info:special-theme-updated"));
+                }, timeUntilDeadline + 100);
+            }
+            window.dispatchEvent(new CustomEvent("troll-info:special-theme-updated"));
+        })();
 
 
         /* =========================================
@@ -1597,7 +1766,20 @@
                     : "💙 Activer mon thème";
 
                 updatePermanentRain();
+                window.dispatchEvent(new CustomEvent("troll-info:special-theme-updated"));
             }
+
+            // L'activation d'Halloween ou de Noël désactive Sapphire,
+            // sans retirer son déblocage.
+            const syncSapphire = event => {
+                active = unlocked && event.type === "troll-info:activate-sapphire";
+                save(ACTIVE_KEY, active);
+                render();
+            };
+
+            window.addEventListener("troll-info:activate-halloween", syncSapphire);
+            window.addEventListener("troll-info:activate-christmas", syncSapphire);
+            window.addEventListener("troll-info:activate-sapphire", syncSapphire);
 
             /* =========================================
                PLUIE DE DIAMANTS DU POPUP
@@ -1751,14 +1933,6 @@
                         new CustomEvent("troll-info:activate-sapphire")
                     );
 
-                    document.body.classList.remove("halloween-theme");
-
-                    try {
-                        localStorage.setItem(
-                            "halloweenThemeActive",
-                            "false"
-                        );
-                    } catch { }
                 }
 
                 render();
@@ -1777,31 +1951,60 @@
                 toggleSapphire();
             });
 
-            /* Si Halloween est activé */
-            window.addEventListener(
-                "troll-info:activate-halloween",
-                () => {
-                    active = false;
-                    save(ACTIVE_KEY, false);
-                    render();
-                }
-            );
-
 
             /* =========================================
                RESTAURATION AU CHARGEMENT
             ========================================= */
 
-            // RÉINITIALISATION TEMPORAIRE SAPPHIRE
-
-            if (active && get("halloweenThemeActive")) {
-                active = false;
-                save(ACTIVE_KEY, false);
-            }
-
             render();
 
             console.info("💎 Sapphire V5.1 prêt.");
+        })();
+
+        /* =========================================
+           THÈMES SPÉCIAUX — EXCLUSIVITÉ AU CHARGEMENT
+           Si plusieurs anciens drapeaux sont actifs,
+           on en conserve un seul (Noël, puis Sapphire,
+           puis Halloween en cas de conflit historique).
+        ========================================= */
+        (() => {
+            const keys = {
+                halloween: "halloweenThemeActive",
+                christmas: "troll-info-christmas-active",
+                sapphire: "troll-info-sapphire-active"
+            };
+
+            const read = key => {
+                try { return localStorage.getItem(key) === "true"; }
+                catch { return false; }
+            };
+
+            const save = (key, value) => {
+                try { localStorage.setItem(key, String(value)); }
+                catch { }
+            };
+
+            let selected = null;
+            if (read(keys.christmas)) selected = "christmas";
+            else if (read(keys.sapphire)) selected = "sapphire";
+            else if (read(keys.halloween)) selected = "halloween";
+
+            Object.entries(keys).forEach(([name, key]) => {
+                save(key, name === selected);
+            });
+
+            if (selected) {
+                window.dispatchEvent(
+                    new CustomEvent(`troll-info:activate-${selected}`)
+                );
+            } else {
+                document.body.classList.remove(
+                    "halloween-theme",
+                    "christmas-theme",
+                    "sapphire-theme"
+                );
+                window.dispatchEvent(new CustomEvent("troll-info:special-theme-updated"));
+            }
         })();
 
     </script>
@@ -1825,8 +2028,8 @@
             if (!panel || !toggle || !close || !categorySelect || !trackSelect ||
                 !playButton || !nextButton || !loopButton || !volumeSlider || !volumeValue || !nowPlaying || !audio) return;
 
-            // Les trois musiques sont rangées dans le dossier "musiques".
-            // La musique de Noël reste volontairement hors du lecteur pour une future mise à jour.
+            // Les musiques classiques et spéciales sont rangées dans le dossier "musiques".
+            // Les pistes spéciales ne sont proposées que lorsque leur thème est ACTIF.
             const musicLibrary = {
                 phonk: [
                     {title: "Phonk", src: "musiques/phonk.mp3"}
@@ -1839,8 +2042,30 @@
                 ]
             };
 
+            const specialOption = document.getElementById("music-special-option");
+
+            function getActiveSpecialTracks() {
+                const tracks = [];
+                const isActive = key => {
+                    try { return localStorage.getItem(key) === "true"; }
+                    catch { return false; }
+                };
+
+                if (isActive("halloweenThemeActive")) {
+                    tracks.push({title: "🎃 Halloween", src: "musiques/music halloween.mp3", theme: "halloween"});
+                }
+                if (isActive("troll-info-sapphire-active")) {
+                    tracks.push({title: "💎 Sapphire", src: "musiques/sapphire.mp3", theme: "sapphire"});
+                }
+                if (isActive("troll-info-christmas-active")) {
+                    tracks.push({title: "🎄 Noël", src: "musiques/music noel.mp3", theme: "christmas"});
+                }
+                return tracks;
+            }
+
             const STORAGE = {
                 category: "troll-info-music-category",
+                regularCategory: "troll-info-music-regular-category",
                 track: "troll-info-music-track",
                 volume: "troll-info-music-volume",
                 loop: "troll-info-music-loop"
@@ -1862,7 +2087,37 @@
             let currentTrackIndex = 0;
 
             function getTracks() {
-                return musicLibrary[categorySelect.value] || [];
+                return categorySelect.value === "special"
+                    ? getActiveSpecialTracks()
+                    : (musicLibrary[categorySelect.value] || []);
+            }
+
+            function updateSpecialCategoryAvailability() {
+                const hasActiveSpecialTheme = getActiveSpecialTracks().length > 0;
+                if (specialOption) {
+                    specialOption.disabled = !hasActiveSpecialTheme;
+                    specialOption.textContent = hasActiveSpecialTheme
+                        ? "🎉 Fêtes & éditions limitées"
+                        : "🎉 Fêtes & éditions limitées (active un thème spécial)";
+                }
+
+                if (!hasActiveSpecialTheme && categorySelect.value === "special") {
+                    const fallback = readSaved(STORAGE.regularCategory, "phonk");
+                    categorySelect.value = musicLibrary[fallback] ? fallback : "phonk";
+                    save(STORAGE.category, categorySelect.value);
+                    fillTrackList(0);
+                }
+            }
+
+            function selectSpecialMusicForActiveTheme() {
+                const tracks = getActiveSpecialTracks();
+                updateSpecialCategoryAvailability();
+                if (!tracks.length) return;
+
+                categorySelect.value = "special";
+                save(STORAGE.category, "special");
+                fillTrackList(0);
+                nowPlaying.textContent = "Thème spécial actif — sélectionne Lecture pour lancer la musique.";
             }
 
             function updatePlayButton() {
@@ -1924,7 +2179,20 @@
             close.addEventListener("click", closePanel);
 
             const savedCategory = readSaved(STORAGE.category, "phonk");
-            categorySelect.value = musicLibrary[savedCategory] ? savedCategory : "phonk";
+            const savedRegularCategory = readSaved(STORAGE.regularCategory, "phonk");
+            const validRegularCategory = musicLibrary[savedRegularCategory] ? savedRegularCategory : "phonk";
+            const hasActiveSpecialTheme = getActiveSpecialTracks().length > 0;
+
+            if (savedCategory === "special" && hasActiveSpecialTheme) {
+                categorySelect.value = "special";
+            } else {
+                categorySelect.value = musicLibrary[savedCategory] ? savedCategory : validRegularCategory;
+            }
+
+            if (categorySelect.value !== "special") {
+                save(STORAGE.regularCategory, categorySelect.value);
+            }
+            updateSpecialCategoryAvailability();
             fillTrackList(readSaved(STORAGE.track, "0"));
             save(STORAGE.category, categorySelect.value);
 
@@ -1952,9 +2220,25 @@
             volumeValue.textContent = initialVolume + " %";
 
             categorySelect.addEventListener("change", () => {
+                if (categorySelect.value === "special" && !getActiveSpecialTracks().length) {
+                    categorySelect.value = readSaved(STORAGE.regularCategory, "phonk");
+                    return;
+                }
+
                 save(STORAGE.category, categorySelect.value);
+                if (categorySelect.value !== "special") {
+                    save(STORAGE.regularCategory, categorySelect.value);
+                }
                 fillTrackList(0);
             });
+
+            window.addEventListener("troll-info:special-theme-updated", () => {
+                updateSpecialCategoryAvailability();
+            });
+
+            window.addEventListener("troll-info:activate-halloween", selectSpecialMusicForActiveTheme);
+            window.addEventListener("troll-info:activate-sapphire", selectSpecialMusicForActiveTheme);
+            window.addEventListener("troll-info:activate-christmas", selectSpecialMusicForActiveTheme);
 
             trackSelect.addEventListener("change", () => {
                 loadTrack(Number(trackSelect.value));
